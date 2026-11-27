@@ -28,6 +28,8 @@ x86/
 [Aa][Rr][Mm]64/
 bld/
 [Bb]in/
+# Supplied fluid2d runtime binaries are kept locally, not tracked.
+/bin/
 [Oo]bj/
 [Ll]og/
 [Ll]ogs/
